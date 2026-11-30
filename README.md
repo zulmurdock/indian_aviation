@@ -9,6 +9,19 @@ An end-to-end data analytics and business intelligence project analyzing **India
 
 ---
 
+## 🎯 Business Questions Solved
+
+This suite is designed for **Airline Network Planners**, **Airport Cargo Operators**, and **Aviation Policy Analysts** to answer four core commercial questions:
+
+| Stakeholder | Business Question | Where It Is Answered |
+| :--- | :--- | :--- |
+| **Aviation Regulators** | How concentrated is India's domestic market, and how resilient is fleet utilization (PLF) during post-2020 capacity expansion? | Page 1: Executive Overview |
+| **Airport Cargo Operators** | Which high-volume domestic passenger corridors under-index on belly-hold air freight, signaling untapped cargo monetization? | Page 2: Domestic Route & Cargo Network |
+| **Airline Network Planners** | How heavily does India's international outbound/inbound traffic depend on Gulf super-connector hubs versus direct European/Asian routes? | Page 3: International Traffic & Global Corridors |
+| **Supply Chain & Freight Planners** | How quickly did international air cargo recover during the 2020 border closures, and which partner countries act as pure freight powerhouses? | Page 3: Partner Country Matrix |
+
+---
+
 ## 📊 Executive Summary & Key Insights
 
 | Metric | Value | Key Takeaway |
