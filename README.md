@@ -136,3 +136,6 @@ india-aviation-analytics/
 │
 ├── LICENSE
 └── README.md
+```
+License
+Code and Power BI templates in this repository are licensed under the MIT License. Source data is published by DGCA and MoCA, Government of India.
