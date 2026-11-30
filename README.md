@@ -34,6 +34,14 @@ This suite is designed for **Airline Network Planners**, **Airport Cargo Operato
 | **Air Cargo Resilience** | **18.29M MT** | International air freight rebounded sharply in Q2–Q3 2020 even while passenger borders remained closed |
 
 ---
+## 💡 Strategic Recommendations
+
+* **Monetize Belly-Hold Cargo on Passenger-Heavy Trunks:** While `Delhi - Mumbai` (62M pax, 0.53M MT) and `Bengaluru - Delhi` (44M pax, 0.51M MT) operate as balanced dual trunks, high-volume routes like `Delhi - Pune` (26M pax) carry disproportionately low freight. Airlines can introduce targeted belly-cargo pricing on these high-frequency passenger corridors to lift route yield.
+* **Mitigate Single-Carrier Market Concentration:** With **IndiGo holding 52.8% of domestic volume** and industry-wide weighted load factors sitting at **83.9%**, slot allocation and airport infrastructure planning must account for single-carrier operational disruption risk.
+* **Expand Direct Widebody Capacity Beyond Gulf Hubs:** Five of India's top seven international corridors terminate in **Dubai**, feeding onward connecting traffic to Gulf carriers (`Emirates 54.5M`, `Etihad 24.0M`, `Qatar Airways 21.3M`). Indian carriers (`IndiGo`, `Air India`) have a clear commercial opening to capture long-haul point-to-point demand on European and North American routes.
+* **Protect Dedicated Freighter Capacity on Trade Corridors:** Because **Hong Kong** and **Germany** generate ~2M MT of air freight on comparatively modest passenger volumes, and international cargo rebounded sharply in Q2-Q3 2020 despite passenger shutdowns, cargo operators should prioritize dedicated freighter allocations on these industrial trade lanes.
+
+---
 
 ## 🖥️ Dashboard Architecture (3-Page Executive Suite)
 
@@ -74,6 +82,14 @@ Raw DGCA & MoCA multi-grain datasets contained mixed date formats, footnote aste
 ### Power BI Star Schema & DAX Highlights
 * **Eliminated Many-to-Many Double Counting:** Built centralized **`Dim_Date`** and **`Dim_Airline`** dimension tables connected via `1:*` (one-to-many) single-direction relationships, preventing `2x` metric inflation across multi-grain fact tables.
 * **Custom DAX Measures:** Implemented dynamic YoY growth (`SAMEPERIODLASTYEAR`), capacity-weighted Passenger Load Factor (`DIVIDE(SUM(Pax), SUM(AvailableSeats))`), bilateral directional symmetry ratios, and cross-filtered country/corridor cargo metrics.
+
+--- 
+## ⚠️ Data Scope & Caveats
+* **Multi-Grain Reporting:** DGCA domestic carrier and city-pair datasets are reported monthly, whereas international carrier and country datasets are reported quarterly. All fact tables are aligned via a centralized `Dim_Date` calendar table.
+* **City-Pair Freight Availability:** Granular domestic city-pair freight and mail tonnage reporting begins in 2020 in DGCA filings; earlier years reflect passenger volume and active corridor counts.
+
+## 📄 License
+Code and Power BI templates in this repository are licensed under the [MIT License](LICENSE). Source data is published by DGCA and MoCA, Government of India.
 
 ---
 
